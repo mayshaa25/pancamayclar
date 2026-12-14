@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Chlarisan &amp; Maysha | Sila Mana yang Kamu Langgar Hari Ini?</title>
+<meta name="description" content="Ikuti satu hari penuh, temukan sila Pancasila mana yang paling sering kita lewatkan, jelajahi perisai Garuda dan sejarahnya, lalu uji pemahamanmu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#cerita">Lewati ke konten</a>
+ 
+<header class="top">
+  <a class="brand" href="#top">Chlarisan &amp; Maysha</a>
+  <nav class="menu" aria-label="Menu utama">
+    <a href="#cerita">Cerita</a><a href="#lima-sila">Lima sila</a><a href="#sejarah">Sejarah</a><a href="#satu-hari">Satu hari</a><a href="#kuis">Kuis</a>
+  </nav>
+  <span class="pgl" id="pgl">Jelajah 0%</span>
+  <div class="nr" id="nr" role="img" aria-label="Neraca lima sila"></div>
+  <div class="pgbar" role="progressbar" aria-label="Progres jelajah" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pgbar"><i></i></div>
+</header>
+ 
+<nav class="tab" aria-label="Menu bawah">
+  <a href="#cerita"><span aria-hidden="true">🎬</span>Cerita</a>
+  <a href="#lima-sila"><span aria-hidden="true">🧭</span>Sila</a>
+  <a href="#sejarah"><span aria-hidden="true">📜</span>Sejarah</a>
+  <a href="#satu-hari"><span aria-hidden="true">🕒</span>Satu hari</a>
+  <a href="#kuis"><span aria-hidden="true">🎯</span>Kuis</a>
+</nav>
+ 
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hcopy">
+      <h1>Sila mana yang kamu langgar hari ini?</h1>
+      <p class="lead">Hampir tidak ada yang berniat jahat. Pelanggaran sila biasanya cuma satu klik, satu candaan, atau satu diam. Tonton pengantarnya, lalu ikuti satu hari penuh dan lihat di mana kamu tergelincir.</p>
+      <a class="btn" href="#cerita">Mulai dari pagi hari</a>
+    </div>
+    <figure class="vid" id="vid">
+      <video id="intro" controls playsinline preload="none" poster="assets/poster.jpg" aria-label="Video pengantar Pancasila, 13 detik, tanpa suara">
+        <source src="assets/intro.mp4" type="video/mp4">
+      </video>
+      <div class="vfall hidden" id="vfall" role="status">
+        <p>Video belum bisa dimuat. Cerita dan seluruh interaksi di bawah tetap bisa dipakai.</p>
+        <a class="btn" href="#cerita">Lanjut ke cerita</a>
+      </div>
+      <figcaption>Video 13 detik tanpa suara: kenalan dengan lima sila.</figcaption>
+    </figure>
+  </div>
+</section>
+ 
+<section id="cerita" class="night">
+  <div class="wrap">
+    <h2>Sehari di grup chat</h2>
+    <p class="sub">Lima kejadian kecil dari satu hari sekolah. Perhatikan siapa yang diam, dan siapa yang bicara.</p>
+    <div class="phone" id="story" aria-live="polite"></div>
+  </div>
+</section>
+ 
+<section id="lima-sila">
+  <div class="wrap">
+    <h2>Lima sila, satu perisai</h2>
+    <p class="sub">Sentuh bagian perisai Garuda Pancasila atau pilih nomor sila. Isi panel berubah mengikuti pilihanmu.</p>
+    <div class="explore">
+      <div class="shield-col">
+        <div id="shield"></div>
+        <div class="pills" id="pills" role="group" aria-label="Pilih sila"></div>
+        <div class="extras" id="extras" role="group" aria-label="Simbol lain pada Garuda"></div>
+      </div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+ 
+<section id="sejarah" class="tint">
+  <div class="wrap narrow">
+    <h2>Dari sidang ke perisai</h2>
+    <p class="sub">Enam titik penting lahirnya Pancasila. Geser dan pilih tanggalnya.</p>
+    <div class="tl" id="tl" role="tablist" aria-label="Linimasa sejarah Pancasila"></div>
+    <div class="tlcard" id="tlcard" aria-live="polite"></div>
+    <div class="acts"><button class="gbtn" id="tlprev">Sebelumnya</button><button class="pbtn" id="tlnext">Berikutnya</button></div>
+  </div>
+</section>
+ 
+<section id="satu-hari">
+  <div class="wrap narrow">
+    <h2>Satu hari, lima pilihan</h2>
+    <p class="sub">Sekarang giliranmu. Pilih yang benar-benar akan kamu lakukan, bukan yang terdengar paling baik. Neraca di atas ikut bergerak.</p>
+    <ol class="day" id="day"></ol>
+    <div id="day-result"></div>
+  </div>
+</section>
+ 
+<section id="kuis" class="tint">
+  <div class="wrap narrow">
+    <h2>Kuis jebakan</h2>
+    <p class="sub">Delapan soal. Beberapa terdengar jelas, padahal ada jebakannya.</p>
+    <div class="qbox" id="quiz"></div>
+  </div>
+</section>
+</main>
+ 
+<footer>
+  <div class="wrap">
+    <p><b>Dibuat oleh Chlarisan dan Maysha.</b></p>
+    <p>Bahan refleksi, bukan penilaian resmi. Pancasila bukan hafalan, tapi kebiasaan kecil yang kita pilih tiap hari.</p>
+  </div>
+</footer>
+ 
+<noscript><p class="wrap">Situs ini memerlukan JavaScript untuk menjalankan cerita, kuis, dan linimasa.</p></noscript>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
